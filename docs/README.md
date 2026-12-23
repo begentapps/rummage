@@ -25,6 +25,7 @@ In **Rummage** you walk round a place as if you were there, looking for things t
   <figure><img src="images/screenshots/03-trainers-in-a-drawer.jpg" alt="A pair of red trainers in an open drawer"><figcaption><strong>There they are!</strong> A pair of trainers in a craft-room drawer.</figcaption></figure>
   <figure><img src="images/screenshots/08-study.jpg" alt="The study with its drawers and cupboard open"><figcaption><strong>The study,</strong> with everything open. Can you spot the duck?</figcaption></figure>
   <figure><img src="images/screenshots/13-church.jpg" alt="The church nave with pews and stained glass"><figcaption><strong>The church:</strong> a lot of pews to look along.</figcaption></figure>
+  <figure><img src="images/screenshots/16-great-hall.jpg" alt="The castle's great hall, with a long table and a fire"><figcaption><strong>The castle:</strong> the table is laid and the fire is lit.</figcaption></figure>
 </div>
 
 [See all the screenshots →](screenshots.md)

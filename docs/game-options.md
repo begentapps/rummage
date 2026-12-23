@@ -17,6 +17,9 @@ Choose where to rummage on the title screen.
   <figure><img src="images/screenshots/07-kitchen.jpg" alt="The family home's kitchen with its cupboards open"><figcaption><strong>Family home:</strong> the kitchen, cupboards open.</figcaption></figure>
   <figure><img src="images/screenshots/11-office.jpg" alt="The main office"><figcaption><strong>Office:</strong> everybody has gone home.</figcaption></figure>
   <figure><img src="images/screenshots/14-chancel.jpg" alt="The church's organ, altar and stained-glass window"><figcaption><strong>Church:</strong> the organ and the altar.</figcaption></figure>
+  <figure><img src="images/screenshots/16-great-hall.jpg" alt="The castle's great hall"><figcaption><strong>Castle:</strong> the great hall.</figcaption></figure>
+  <figure><img src="images/screenshots/19-school-library.jpg" alt="The school library"><figcaption><strong>School:</strong> the library.</figcaption></figure>
+  <figure><img src="images/screenshots/21-shop.jpg" alt="The corner shop"><figcaption><strong>Shop:</strong> plenty of shelves.</figcaption></figure>
 </div>
 
 ## What goes missing
@@ -42,6 +45,12 @@ The game puts decorations up by the date on your device:
 - **Halloween:** 17 to 31 October
 
 Each place decorates in its own way. The office makes a token effort, the church keeps it subtle, and the castle goes all out.
+
+<div class="shots">
+  <figure><img src="images/screenshots/24-christmas-castle.jpg" alt="The castle's great hall with a tall Christmas tree"><figcaption><strong>Christmas</strong> in the castle.</figcaption></figure>
+  <figure><img src="images/screenshots/25-halloween-castle.jpg" alt="The castle kitchen with a pumpkin, a cauldron, bats and ghosts"><figcaption><strong>Halloween</strong> in the castle.</figcaption></figure>
+  <figure><img src="images/screenshots/26-easter-home.jpg" alt="The dining room with daffodils and a chocolate egg"><figcaption><strong>Easter</strong> at home.</figcaption></figure>
+</div>
 
 Would you rather not have them? Tap **Decorations on** to switch them off. The button is on the title and pause screens, and only appears while there's a season on.
 
